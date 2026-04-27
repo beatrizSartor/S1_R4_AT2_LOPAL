@@ -1,14 +1,16 @@
-let par;
-par = Number(prompt("Escreva algum número inteiro"));
-
-if (isNaN(par)) {
-    alert("Você não digitou um número!");
+let compra 
+let desconto 
+let valor 
+let cashback
+compra=Number(prompt("Digite o valor da compra;"))
+if(isNaN(compra))
+    print("inválido");
+else
+    if(compra>=150){
+        desconto=(compra*0.02)
+        alert("O valor total foi R$ ${compra} , com desconto de R$ ${desconto} de desconto.")
 }
-else {
-    if (par % 2 == 0) {
-        alert("O número digitado é par")
-    }
-    else {
-        alert("O número digitado é impar")
-    }
+else{
+    cashback=compra*0.02
+    alert("O valor total foi de R${compra} e você ganhou R$ ${cashback} de cashback.")
 }
